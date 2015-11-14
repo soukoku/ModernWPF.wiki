@@ -1,9 +1,6 @@
 # ModernWPF Documentation
 
 This is a library that allows you to create a modern-style application in WPF 4 or higher.
-Use these links to jump to a section.
-
-[TOC]
 
 ## Features overview
 + Easily create border-less window with resizing drop-shadows like VS 2012 or Office 2013 without using WindowStyle="None" property.
